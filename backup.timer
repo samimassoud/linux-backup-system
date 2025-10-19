@@ -1,0 +1,11 @@
+
+[Unit]
+Description=Run backup script every day at 15:00 / 3:00PM with persistence
+
+[Timer]
+OnCalendar=*-*-* 15:00:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target
+

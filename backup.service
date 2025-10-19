@@ -1,0 +1,14 @@
+
+[Unit] 
+Description=Automated backup service
+Wants=backup.time
+
+[Service]
+Type=onshot
+ExecStart=/usr/local/bin/backup/backup.sh
+User=root
+Group=root
+WorkingDirectory=/usr/local/bin/backup
+
+[Install]
+WantedBy=multi-user.target
